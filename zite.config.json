@@ -3,5 +3,11 @@
   "project": {
     "name": "Merlin's Chest",
     "basePublicIdentifier": "1b28f23b03aa4735"
+  },
+  "integrations": {
+    "github": {
+      "type": "github",
+      "connectionId": "svc_604528"
+    }
   }
 }
