@@ -9,6 +9,7 @@ import { Dust } from '../components/Dust';
 import { EndOverlay, SpoilsScreen, TitleScreen } from '../components/Screens';
 import { StoryScreen } from '../components/StoryScreen';
 import { TopControls } from '../components/TopControls';
+import { CheatMenu } from '../components/CheatMenu';
 
 export const Route = createFileRoute('/')({
   ssr: false,
@@ -53,6 +54,7 @@ function Game() {
       </AnimatePresence>
       <Dust />
       <TopControls />
+      <CheatMenu api={api} />
       {(g.phase === 'victory' || g.phase === 'defeat') && (
         <EndOverlay g={g} won={g.phase === 'victory'} onAgain={api.newRun} onTitle={api.toTitle} />
       )}

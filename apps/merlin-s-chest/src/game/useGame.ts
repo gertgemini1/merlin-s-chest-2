@@ -415,7 +415,12 @@ export function useGame(onSave?: (e: SaveEvent) => void) {
 
   const enemyDef = ENEMIES[g.route[g.encounter]];
   const intent = enemyDef.pattern[g.intentIdx % enemyDef.pattern.length];
-  return { g, enemyDef, intent, act: actOf(g.encounter), playCard, endTurn, newRun, resumeRun, toTitle, pickReward, continueStory };
+  return { g, enemyDef, intent, act: actOf(g.encounter), playCard, endTurn, newRun, resumeRun, toTitle, pickReward, continueStory,
+    cheat: (fn: (game: Game) => void) => { fn(g); force(); },
+    cheatDraw: (n: number) => { void drawCards(n); },
+    cheatJump: (idx: number) => { g.encounter = Math.max(0, Math.min(TOTAL_FIGHTS - 1, idx)); enterFight(g.encounter); },
+    newUid: uid,
+  };
 }
 
 export type GameApi = ReturnType<typeof useGame>;
