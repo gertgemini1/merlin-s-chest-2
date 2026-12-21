@@ -1,3 +1,138 @@
 {
-  "tables": []
+  "tables": [
+    {
+      "id": "tfdgy96KQTe",
+      "sdkName": "gameSaves",
+      "name": "Game Saves",
+      "primaryFieldId": "fvjYca7LvFq",
+      "fields": [
+        {
+          "id": "fvjYca7LvFq",
+          "sdkName": "saveNumber",
+          "definition": {
+            "name": "Save Number",
+            "type": "autonumber",
+            "template": {}
+          }
+        },
+        {
+          "id": "fv6UrW84u8h",
+          "sdkName": "player",
+          "definition": {
+            "name": "Player",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "f1ChBwLBqTA",
+          "sdkName": "runInProgress",
+          "definition": {
+            "name": "Run In Progress",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fg9HGESC33f",
+          "sdkName": "encounter",
+          "definition": {
+            "name": "Encounter",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "furtvj8Q7Nx",
+          "sdkName": "health",
+          "definition": {
+            "name": "Health",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fpPAYvXa6hi",
+          "sdkName": "deck",
+          "definition": {
+            "name": "Deck",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "foRxDYYUrGJ",
+          "sdkName": "turnsTaken",
+          "definition": {
+            "name": "Turns Taken",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fkGXwJoyVY9",
+          "sdkName": "damageDealt",
+          "definition": {
+            "name": "Damage Dealt",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fpeADP6L4pe",
+          "sdkName": "runsWon",
+          "definition": {
+            "name": "Runs Won",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "frtNsdWrEdv",
+          "sdkName": "runsPlayed",
+          "definition": {
+            "name": "Runs Played",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fmXKy64a6YS",
+          "sdkName": "lastSaved",
+          "definition": {
+            "name": "Last Saved",
+            "type": "updated_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
