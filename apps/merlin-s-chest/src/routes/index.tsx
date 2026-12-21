@@ -10,6 +10,7 @@ import { EndOverlay, SpoilsScreen, TitleScreen } from '../components/Screens';
 import { StoryScreen } from '../components/StoryScreen';
 import { TopControls } from '../components/TopControls';
 import { CheatMenu } from '../components/CheatMenu';
+import { InstallButton } from '../components/InstallButton';
 
 export const Route = createFileRoute('/')({
   ssr: false,
@@ -55,6 +56,7 @@ function Game() {
       <Dust />
       <TopControls />
       <CheatMenu api={api} />
+      <InstallButton />
       {(g.phase === 'victory' || g.phase === 'defeat') && (
         <EndOverlay g={g} won={g.phase === 'victory'} onAgain={api.newRun} onTitle={api.toTitle} />
       )}
