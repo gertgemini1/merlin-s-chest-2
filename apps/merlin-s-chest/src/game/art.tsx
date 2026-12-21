@@ -52,21 +52,20 @@ export const CARD_ART: Record<string, string> = {
   wildfire: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/8EmjgzZj9uUhk3ijGBnpoh/img_A6ZjdRgBcwR84ETY.jpg',
   manasurge: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/jhpXnVg6ih6Ly6bub48AFU/img_sE9L3lQMRnBk0CUd.jpg',
   arcanemissiles: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/dkp91jYs5DUoGNaEVcE3VB/img_X8pjy6xQAFRyynpN.jpg',
+  timewarp: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/btjNw6mr9Hdzz5zwA9jGWB/img_fE5DlaNvfdMQtzZv.jpg',
+  healingrain: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/9LWWJD7nJxr9xVxXMf3rmn/img_JnfpkwKvZexQP-Tn.jpg',
+  rejuvenation: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/kTFuKwSMGDG5gxokt1WGi9/img_m6RPSGqmoPzYwEvD.jpg',
+  vampirictouch: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/dcTswLrtmnb4dnKBNgkMr6/img_miew9RMlFwxBRkxu.jpg',
+  hex: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/7yQNNPBpGjVYeg6nvN4yFa/img_1IlpkLi3cAOJYP9p.jpg',
+  starfall: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/gc3y32mPn2AuDsaBkLFQ94/img_SLrU-l8zsLQn7L3U.jpg',
+  scry: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/t9doE1eT6RzRT89sNKz68a/img_dsQaGlz0xWcrzUIg.jpg',
+  meteor: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/vttnikZ9KLGhuJN2LyiddN/img_F1h79XwCJw-S9H4J.jpg',
+  phoenix: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/4kaJ8kzk4bkbUkzW46rHH5/img_52VkgDutgEN-eLUZ.jpg',
+  voidrift: 'https://images.fillout.com/962134/9i7je7e7qy/generated-images/owuekf7qwaskGPjgeTFg3x/img_Nt8j6xeQ9NX9uF2Q.jpg',
 };
 
-/** Cards still waiting for their own painting borrow the closest existing one. */
-export const ART_FALLBACK: Record<string, string> = {
-  timewarp: 'insight',
-  healingrain: 'moonwell',
-  rejuvenation: 'moonwell',
-  vampirictouch: 'bloodletter',
-  hex: 'soulfire',
-  starfall: 'thunder',
-  scry: 'insight',
-  meteor: 'ember',
-  phoenix: 'moonwell',
-  voidrift: 'soulfire',
-};
+/** Any future card without its own painting borrows the closest existing one. */
+export const ART_FALLBACK: Record<string, string> = {};
 
 export const cardArtUrl = (id: CardId) => CARD_ART[id] ?? CARD_ART[ART_FALLBACK[id]] ?? CARD_ART.strike;
 
